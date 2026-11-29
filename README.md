@@ -110,17 +110,27 @@ Reproducibility · Scientific integrity · Transparent methods · Responsible in
 ## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/lathushanrk-cmd?tab=repositories"><img src="https://img.shields.io/badge/Research_Repositories-3-087D78?style=for-the-badge" alt="Three research repositories"></a>
-  <img src="https://img.shields.io/badge/Languages-Python_%7C_TypeScript-2563A8?style=for-the-badge" alt="Python and TypeScript">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lathushanrk-cmd&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lathushanrk-cmd&amp;theme=github">
+    <img width="310" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lathushanrk-cmd&amp;theme=github" alt="GitHub statistics">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lathushanrk-cmd&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lathushanrk-cmd&amp;theme=github">
+    <img width="310" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lathushanrk-cmd&amp;theme=github" alt="Repository languages">
+  </picture>
 </p>
-
-| Research repository | Commit history |
-| :--- | :--- |
-| Neural State Space Lab | [View commits](https://github.com/lathushanrk-cmd/neural-state-space-lab/commits/main/) |
-| Neuro Multimodal Alignment | [View commits](https://github.com/lathushanrk-cmd/neuro-multimodal-alignment/commits/main/) |
-| NEUROSIGHT AI | [View commits](https://github.com/lathushanrk-cmd/neurosight-ai/commits/main/) |
-
-<p align="center"><a href="https://github.com/lathushanrk-cmd#year-list-container"><strong>GitHub contribution activity</strong></a> · <a href="https://github.com/lathushanrk-cmd?tab=repositories">All repositories</a></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=lathushanrk-cmd&amp;theme=dark&amp;hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=lathushanrk-cmd&amp;theme=default&amp;hide_border=true">
+    <img width="620" src="https://streak-stats.demolab.com/?user=lathushanrk-cmd&amp;theme=default&amp;hide_border=true" alt="Contribution streak">
+  </picture>
+</p>
+<p align="center"><a href="https://github.com/lathushanrk-cmd">Native GitHub activity</a> · <a href="https://github.com/lathushanrk-cmd?tab=repositories">Repositories</a></p>
+<p align="center"><sub>External widgets may be temporarily unavailable. Language statistics are not a measure of proficiency.</sub></p>
+<!-- If widgets become unreliable, remove the affected picture blocks; native links remain usable. -->
 
 ---
 
