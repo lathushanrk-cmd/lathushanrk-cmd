@@ -136,4 +136,3 @@ Reproducibility · Scientific integrity · Transparent methods · Responsible in
 
 <p align="center"><strong>Understanding the brain. Preserving possibility.</strong></p>
 <p align="center">Memory · Cognition · Identity · Human Ageing</p>
-<p align="center"><sub>Conceptual brain hologram artwork; not experimental data.</sub></p>
