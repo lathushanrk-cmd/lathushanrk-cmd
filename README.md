@@ -42,7 +42,7 @@ I use computational modelling and scientific software development alongside my b
 | Human biological ageing | Molecular and cellular ageing, senescence, genomic stability, metabolism and tissue function |
 | Brain ageing & healthy longevity | Cognitive ageing, neurodegeneration, resilience and regenerative or rejuvenation research |
 
-I am actively expanding my knowledge across these fields to develop a deeper understanding of neuroscience and human ageing.
+I am eager to learn and expand my knowledge across the different fields of neuroscience and human ageing, connecting insights from molecular and cellular processes to brain function, cognition and the human lifespan.
 
 ### From connections to continuity
 
