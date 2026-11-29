@@ -15,7 +15,7 @@
   <a href="mailto:lathushanrk.res@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square" alt="Email"></a>
   <!-- Add a portfolio link here when available: [PLACEHOLDER: Website URL] -->
 </p>
-<p align="center"><a href="#research-directions">Research</a> · <a href="#research-highlights">Highlights</a> · <a href="#featured-projects">Projects</a> · <a href="#technical-toolkit">Toolkit</a> · <a href="#github-activity">Activity</a></p>
+<p align="center"><a href="#research-directions">Research</a> · <a href="#featured-projects">Projects</a> · <a href="#technical-toolkit">Toolkit</a> · <a href="#github-activity">Activity</a></p>
 
 ---
 
@@ -25,7 +25,7 @@ My research interests span neuroscience across molecular, cellular, systems, cog
 
 My central interest is understanding the relationships between neural connectivity, synaptic organisation, neurochemical dynamics, memory, cognition and individual identity. A complementary direction is understanding the mechanisms of ageing and investigating approaches that may preserve biological integrity and function across the lifespan.
 
-Computational modelling and software development are tools I use to explore biological questions, rather than the limits of my research interests.
+I use computational modelling and scientific software development alongside my broader study of neuroscience and human ageing.
 
 ## Research Directions
 
@@ -42,7 +42,7 @@ Computational modelling and software development are tools I use to explore biol
 | Human biological ageing | Molecular and cellular ageing, senescence, genomic stability, metabolism and tissue function |
 | Brain ageing & healthy longevity | Cognitive ageing, neurodegeneration, resilience and regenerative or rejuvenation research |
 
-These are research interests and learning directions, not claims of specialist expertise in every field.
+I am actively expanding my knowledge across these fields to develop a deeper understanding of neuroscience and human ageing.
 
 ### From connections to continuity
 
@@ -50,19 +50,7 @@ These are research interests and learning directions, not claims of specialist e
 - **Dynamic brain states:** How do neural activity and neurochemical processes interact across biological scales?
 - **Human ageing:** What drives functional decline across tissues and systems, and how might biological and cognitive function be preserved?
 
-My long-term interests include brain information mapping, preservation and reconstruction. These remain open scientific questions, not demonstrated capabilities.
-
-## Research Highlights
-
-| Research output or direction | Scope / status |
-| :--- | :--- |
-| Brain ageing and neuroimaging | MRI and amyloid PET analysis using OASIS-3; research manuscript work |
-| Neuronal resilience in Alzheimer's disease | Exploratory research using SEA-AD; poster draft |
-| Neurochemical biomarkers of consciousness | Systematic review; oral conference presentation (ICTAR 2026) |
-| Wearable neurological monitoring | Conceptual migraine-prediction framework; oral conference presentation (ICACT 2026) |
-| Human ageing and longevity | Broader research interests in ageing mechanisms, regeneration and preservation of function |
-
-<!-- [PLACEHOLDER: Verified publication DOI, conference link or poster URL] -->
+My long-term interests include brain information mapping, preservation and reconstruction.
 
 ## Featured Projects
 
@@ -115,10 +103,6 @@ My long-term interests include brain information mapping, preservation and recon
   <img src="https://img.shields.io/badge/Galaxy-334155?style=flat-square" alt="Galaxy">
 </p>
 
-## Scientific Datasets & Resources
-
-[OASIS-3](https://sites.wustl.edu/oasisbrains/) · [SEA-AD](https://sea-ad.org/) · [PhysioNet](https://physionet.org/)
-
 ## Research Principles
 
 Reproducibility · Scientific integrity · Transparent methods · Responsible interpretation of biological and clinical evidence.
@@ -126,27 +110,17 @@ Reproducibility · Scientific integrity · Transparent methods · Responsible in
 ## GitHub Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lathushanrk-cmd&amp;theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lathushanrk-cmd&amp;theme=github">
-    <img width="310" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lathushanrk-cmd&amp;theme=github" alt="GitHub statistics">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lathushanrk-cmd&amp;theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lathushanrk-cmd&amp;theme=github">
-    <img width="310" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lathushanrk-cmd&amp;theme=github" alt="Repository languages">
-  </picture>
+  <a href="https://github.com/lathushanrk-cmd?tab=repositories"><img src="https://img.shields.io/badge/Research_Repositories-3-087D78?style=for-the-badge" alt="Three research repositories"></a>
+  <img src="https://img.shields.io/badge/Languages-Python_%7C_TypeScript-2563A8?style=for-the-badge" alt="Python and TypeScript">
 </p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=lathushanrk-cmd&amp;theme=dark&amp;hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=lathushanrk-cmd&amp;theme=default&amp;hide_border=true">
-    <img width="620" src="https://streak-stats.demolab.com/?user=lathushanrk-cmd&amp;theme=default&amp;hide_border=true" alt="Contribution streak">
-  </picture>
-</p>
-<p align="center"><a href="https://github.com/lathushanrk-cmd">Native GitHub activity</a> · <a href="https://github.com/lathushanrk-cmd?tab=repositories">Repositories</a></p>
-<p align="center"><sub>External widgets may be temporarily unavailable. Language statistics are not a measure of proficiency.</sub></p>
-<!-- If widgets become unreliable, remove the affected picture blocks; native links remain usable. -->
+
+| Research repository | Commit history |
+| :--- | :--- |
+| Neural State Space Lab | [View commits](https://github.com/lathushanrk-cmd/neural-state-space-lab/commits/main/) |
+| Neuro Multimodal Alignment | [View commits](https://github.com/lathushanrk-cmd/neuro-multimodal-alignment/commits/main/) |
+| NEUROSIGHT AI | [View commits](https://github.com/lathushanrk-cmd/neurosight-ai/commits/main/) |
+
+<p align="center"><a href="https://github.com/lathushanrk-cmd#year-list-container"><strong>GitHub contribution activity</strong></a> · <a href="https://github.com/lathushanrk-cmd?tab=repositories">All repositories</a></p>
 
 ---
 
