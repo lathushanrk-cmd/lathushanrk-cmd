@@ -54,11 +54,13 @@ My long-term interests include brain information mapping, preservation and recon
 
 ## Featured Projects
 
+<!-- PROJECTS:START -->
 | Project | Methods & research value |
 | :--- | :--- |
 | [**Neural State Space Lab**](https://github.com/lathushanrk-cmd/neural-state-space-lab) | Python research software for neural trajectories, state-space modelling, simulated perturbation and recovery, with statistical controls. |
 | [**Neuro Multimodal Alignment**](https://github.com/lathushanrk-cmd/neuro-multimodal-alignment) | RSA, CCA, Procrustes and time-resolved analysis for comparing paired neural representations with cross-validation and null controls. |
 | [**NEUROSIGHT AI**](https://github.com/lathushanrk-cmd/neurosight-ai) | Experimental local webcam iris-tracking interface with baseline calibration, visualisation and quality assessment. Not a validated medical device. |
+<!-- PROJECTS:END -->
 
 <p align="center"><a href="https://github.com/lathushanrk-cmd?tab=repositories"><strong>Explore all repositories</strong></a></p>
 
@@ -111,26 +113,25 @@ Reproducibility · Scientific integrity · Transparent methods · Responsible in
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lathushanrk-cmd&amp;theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lathushanrk-cmd&amp;theme=github">
-    <img width="310" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lathushanrk-cmd&amp;theme=github" alt="GitHub statistics">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity/stats-light.svg">
+    <img width="48%" src="./assets/activity/stats-light.svg" alt="GitHub statistics">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lathushanrk-cmd&amp;theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lathushanrk-cmd&amp;theme=github">
-    <img width="310" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lathushanrk-cmd&amp;theme=github" alt="Repository languages">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity/languages-light.svg">
+    <img width="48%" src="./assets/activity/languages-light.svg" alt="Top Languages by Repo">
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=lathushanrk-cmd&amp;theme=dark&amp;hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=lathushanrk-cmd&amp;theme=default&amp;hide_border=true">
-    <img width="620" src="https://streak-stats.demolab.com/?user=lathushanrk-cmd&amp;theme=default&amp;hide_border=true" alt="Contribution streak">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/streak-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity/streak-light.svg">
+    <img width="100%" src="./assets/activity/streak-light.svg" alt="Commit activity and streak">
   </picture>
 </p>
-<p align="center"><a href="https://github.com/lathushanrk-cmd">Native GitHub activity</a> · <a href="https://github.com/lathushanrk-cmd?tab=repositories">Repositories</a></p>
-<p align="center"><sub>External widgets may be temporarily unavailable. Language statistics are not a measure of proficiency.</sub></p>
-<!-- If widgets become unreliable, remove the affected picture blocks; native links remain usable. -->
+<p align="center"><a href="https://github.com/lathushanrk-cmd">GitHub contribution calendar</a> · <a href="https://github.com/lathushanrk-cmd?tab=repositories">Repositories</a></p>
+
 
 ---
 
